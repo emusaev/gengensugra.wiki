@@ -9,7 +9,7 @@
  * [F1_decomposition](https://github.com/emusaev/gengensugra/blob/main/F1-flux_decomposition.tex)
  * [F3_decomposition](https://github.com/emusaev/gengensugra/blob/main/F3-flux_decomposition.tex)
 
-3. Equations of DFT in the flux formulation
+3. Equations of DFT in the flux formulation: ordinary and generalized sugra
  * [EoM_gen10](https://github.com/emusaev/gengensugra/blob/main/EoM_gen10.tex)
  
 4. Yang-Baxter deformation of F3 and F2
