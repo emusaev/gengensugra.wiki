@@ -12,3 +12,6 @@
 3. Equations of DFT in the flux formulation
  * [EoM_gen10](https://github.com/emusaev/gengensugra/blob/main/EoM_gen10.tex)
  
+4. Yang-Baxter deformation of F3 and F2
+ * [10D_F1_deformation](https://github.com/emusaev/gengensugra/blob/main/10D_F1_deformation.tex)
+ * [10D_F3_deformation](https://github.com/emusaev/gengensugra/blob/main/10D_F3_deformation.tex)
