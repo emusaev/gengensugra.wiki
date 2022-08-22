@@ -4,4 +4,11 @@
  * [F1_variation](https://github.com/emusaev/gengensugra/blob/main/F1-flux_variation.tex)
  * [F3_variation](https://github.com/emusaev/gengensugra/blob/main/F3-flux_variation.tex)
  * [u-decomposition](https://github.com/emusaev/gengensugra/blob/main/u_decomposition.tex)
+
+2. Decomposition of DFT fluxes in terms of supergravity fields
+ * [F1_decomposition](https://github.com/emusaev/gengensugra/blob/main/F1-flux_decomposition.tex)
+ * [F3_decomposition](https://github.com/emusaev/gengensugra/blob/main/F3-flux_decomposition.tex)
+
+3. Equations of DFT in the flux formulation
+ * [EoM_gen10](https://github.com/emusaev/gengensugra/blob/main/EoM_gen10.tex)
  
