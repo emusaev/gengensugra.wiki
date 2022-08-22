@@ -1,3 +1,6 @@
 ### Calculations for the D=10 case
 
-1. Variation of fluxes F3 and F1
+1. Variation of fluxes:
+ * [F1_variation](https://github.com/emusaev/gengensugra/blob/main/F1-flux_variation.tex)
+ * [F3_variation](https://github.com/emusaev/gengensugra/blob/main/F3-flux_variation.tex)
+ 
