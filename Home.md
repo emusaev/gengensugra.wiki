@@ -15,3 +15,8 @@
 4. Yang-Baxter deformation of F3 and F2
  * [10D_F1_deformation](https://github.com/emusaev/gengensugra/blob/main/10D_F1_deformation.tex)
  * [10D_F3_deformation](https://github.com/emusaev/gengensugra/blob/main/10D_F3_deformation.tex)
+
+### Calculations for the D=11=7+4 case
+
+1. Constraints on J^{mn} from Bianchi identities
+ * [BI_to_X](https://github.com/emusaev/gengensugra/blob/main/BI_to_X.tex)
