@@ -26,6 +26,7 @@
  * [SL5_flux_form](https://github.com/emusaev/gengensugra/blob/main/.tex)
 
 3. Equations of motion of SL(5) theory and flux shift
+ * [External_SL5](https://github.com/emusaev/gengensugra/blob/main/SL5_EOMs_without_truncation.tex)
  * [deltaF_to_X](https://github.com/emusaev/gengensugra/blob/main/deltaF_to_X.tex)
  * [EoM_varE](https://github.com/emusaev/gengensugra/blob/main/EoM_varE.tex)
  * [EoM_varE_ALL](https://github.com/emusaev/gengensugra/blob/main/EoM_varE_ALL.tex)
